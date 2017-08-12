@@ -75,3 +75,7 @@ make
 ```
 
 Test `sudo ./rtl_ais -n`
+
+## Install Computer Core
+
+Follow instructions in the projects [README](https://github.com/ShipsComputer/ComputerCore)
